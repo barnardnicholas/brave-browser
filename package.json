@@ -1,7 +1,8 @@
 {
   "name": "brave",
-  "version": "1.102.55",
+  "version": "1.102.60",
   "description": "Brave browser for Android, iOS, Linux, macOS, and Windows",
+  "private": true,
   "homepage": "https://github.com/brave/brave-browser#readme",
   "bugs": {
     "url": "https://github.com/brave/brave-browser/issues"
